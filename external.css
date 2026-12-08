@@ -1,8 +1,6 @@
 /*p{
     color:aqua;
     background-color:brown;
-}*/
-
 .cse3{
 
     color:aquamarine;
@@ -15,9 +13,41 @@
 #ab{
     color:burlywood;
     text-align: centre;
-}
 div{
+
+    box-sizing: border-box;
+    height:100px;
+    width:200px;
+
     padding: 20px 10px;
     margin: 10px 20px 30px;
     border: 1px solid red;
+}*/
+    
+     
+.container {
+    border: 2px solid gray;
+    padding: 15px;
+    width: 500px;
+}
+
+.card {
+    display: inline-block;
+    width: 120px;
+    height: 170px;
+    margin: 10px;
+    padding: 10px;
+    text-align: center;
+}
+
+.book {
+    background-color: yellowgreen;
+}
+
+.smartphone {
+    background-color: lightcoral;
+}
+
+.watch {
+    background-color: lightblue;
 }
